@@ -18,7 +18,7 @@ Each game has a daily round and an archive of past days.
 
 ## This repository
 
-This is the published website: the files a browser loads.
+This repository holds only this description. The game files are not public.
 
 ## Credits
 
