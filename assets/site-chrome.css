@@ -1,0 +1,146 @@
+/* Shared page chrome: one footer style and one small daily label. */
+
+.menu-daily {
+  margin: 9px 0 0;
+  font-family: var(--font-display, "Fredoka", "Trebuchet MS", system-ui, sans-serif);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  line-height: 1.2;
+  color: inherit;
+  opacity: 0.76;
+}
+
+.site-footer {
+  max-width: 62ch;
+  margin: 22px auto 0;
+  padding-top: 15px;
+  border-top: 1px dashed currentColor;
+  color: inherit;
+  font-family: "Nunito", "Trebuchet MS", system-ui, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.5;
+  text-align: center;
+  opacity: 0.72;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+.site-footer a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* The game menus put a theme button in the lower-right corner. Keep the
+   shared footer clear of it. */
+.menu-card > .site-footer {
+  padding-right: 64px;
+}
+
+@media (max-width: 640px) {
+  .menu-daily {
+    font-size: 12px;
+  }
+
+  .site-footer {
+    font-size: 11px;
+    margin-top: 14px;
+  }
+
+  .menu-card > .site-footer {
+    margin-top: 10px;
+    padding-top: 8px;
+    line-height: 1.45;
+  }
+}
+
+@media (max-height: 760px) {
+  .menu-card > .site-footer {
+    margin-top: 8px;
+    padding-top: 7px;
+    font-size: 10.5px;
+  }
+}
+
+/* ======================= SHARED QUENBLY MASCOT ======================== */
+/* One drawing, one file: /assets/mascot.svg. Each game picks a pose. */
+
+.quenbly-mascot {
+  display: block;
+  overflow: visible;
+  filter: drop-shadow(8px 12px 10px rgba(11, 6, 36, 0.24));
+}
+
+.quenbly-mascot--start {
+  width: clamp(96px, 13vw, 132px);
+  height: auto;
+}
+
+.quenbly-mascot--result {
+  width: 74px;
+  height: auto;
+}
+
+.quenbly-mascot--float {
+  animation: quenblyMascotFloat 4.4s ease-in-out infinite alternate;
+}
+
+@keyframes quenblyMascotFloat {
+  from { transform: translateY(0) rotate(-1deg); }
+  to { transform: translateY(-7px) rotate(1deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .quenbly-mascot--float { animation: none; }
+}
+
+/* ======================= TOUCH TARGETS ======================== */
+/* Keep the visual size, but give every shared control a 44 px hit area. */
+
+.card-sound,
+.theme-toggle { min-width: 44px; min-height: 44px; }
+
+/* Header icons keep their visual size so the 390 px bar does not overflow. */
+.hud-sound,
+.hud-pause { position: relative; }
+.hud-sound::after,
+.hud-pause::after {
+  content: "";
+  position: absolute;
+  inset: -7px;
+  border-radius: 50%;
+}
+
+.menu-mode,
+.screen-primary,
+.screen-secondary { min-height: 44px; }
+
+.hub-link,
+.brand { min-width: 44px; min-height: 44px; }
+
+.menu-link,
+#how-toggle,
+#archive-toggle,
+#archive-open,
+.summary-menu,
+.summary-hub,
+.site-footer a { position: relative; }
+
+.menu-link::after,
+#how-toggle::after,
+#archive-toggle::after,
+#archive-open::after,
+.summary-menu::after,
+.summary-hub::after,
+.site-footer a::after {
+  content: "";
+  position: absolute;
+  inset: -9px 0;
+}
+
+/* The hub archive button already has width; only its height was short. */
+#archive-open { min-height: 44px; }

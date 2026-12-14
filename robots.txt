@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /server
+Disallow: /server.mjs
+Disallow: /data
+Disallow: /package.json
+Disallow: /.
+Disallow: /*/.
+
+Sitemap: https://quenbly.qd.je/sitemap.xml

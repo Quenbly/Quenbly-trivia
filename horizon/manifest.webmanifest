@@ -1,0 +1,18 @@
+{
+  "name": "Horizon · Quenbly",
+  "short_name": "Horizon",
+  "description": "A free daily game. Read the real data, draw the years ahead, and see how close you land.",
+  "start_url": "/horizon/",
+  "scope": "/horizon/",
+  "display": "standalone",
+  "background_color": "#0B0E2A",
+  "theme_color": "#0B0E2A",
+  "icons": [
+    {
+      "src": "/assets/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
