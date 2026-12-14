@@ -14,7 +14,7 @@ theme, sound you can turn off.
 - **Margin** — set a net wide enough to catch the true answer.
 - **Horizon** — draw the line you think a trend follows.
 
-Each game has a daily round and an archive of past days.
+Each game has a daily round, an unlimited mode and an archive of past days.
 
 ## This repository
 
